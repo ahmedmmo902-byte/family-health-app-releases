@@ -4,22 +4,22 @@
   "app": "accounting",
   "channel": "production",
   "packageName": "com.example.accounting",
-  "versionCode": 73,
-  "versionName": "1.0.72",
-  "apkUrl": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/accounting-v1.0.72/accounting-1.0.72.apk",
-  "sha256": "551857b4bc2b54d747f53a525eab56333ac3a1db6311b1d3248fec736b7189d7",
-  "sizeBytes": 84837086,
+  "versionCode": 77,
+  "versionName": "1.0.76",
+  "apkUrl": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/accounting-v1.0.76/accounting-1.0.76.apk",
+  "sha256": "586eafab797c68c0192bba3bbba7481b1ae4bfccd23a5b0fe2be532071b3afd1",
+  "sizeBytes": 85181306,
   "required": true,
-  "notes": "إصلاح مزامنة بنود الفاتورة المكتملة وتوضيح حالة القبض، وتمرير صفحة الأصناف، وتنزيل أخف لأجهزة ARM64.",
+  "notes": "مرتجع الإنهاء جزء من الفاتورة، وتصحيح التحصيل الكامل مع المرتجعات، وتعديل المرتجع من شاشة الفاتورة، وتنسيق وسرعة أفضل.",
   "artifacts": [
     {
       "abi": "arm64-v8a",
       "packageName": "com.example.accounting",
-      "versionCode": 73,
-      "versionName": "1.0.72",
-      "url": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/accounting-v1.0.72/accounting-1.0.72-arm64-v8a.apk",
-      "sha256": "7551e6fb24e2ece536071735384a19d1c524f1c4e920d77d4d391d96003e7ecb",
-      "sizeBytes": 30991049
+      "versionCode": 77,
+      "versionName": "1.0.76",
+      "url": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/accounting-v1.0.76/accounting-1.0.76-arm64-v8a.apk",
+      "sha256": "ff6e50afd4a46317e6806d8037fbf6ff4a04925203e0ae8591292fe2787a9c7c",
+      "sizeBytes": 31122277
     }
   ]
 }
