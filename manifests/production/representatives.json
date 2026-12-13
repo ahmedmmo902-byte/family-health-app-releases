@@ -4,12 +4,12 @@
   "app": "representatives",
   "channel": "production",
   "packageName": "com.familyhealth.representatives",
-  "versionCode": 12,
-  "versionName": "1.0.11",
-  "apkUrl": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/representatives-v1.0.11/representatives-1.0.11.apk",
-  "sha256": "814af49987e00b8de630663a86ad3a1fd45052ec8b36f4a21cf801769231f2a7",
+  "versionCode": 13,
+  "versionName": "1.0.12",
+  "apkUrl": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/representatives-v1.0.12/representatives-1.0.12.apk",
+  "sha256": "81e45c545e04c6e07f009f7c3697f25a7afbf70a4cc30b66ab3dfe01eaf67a19",
   "sizeBytes": 66570860,
   "required": true,
-  "notes": "محرر فاتورة مثل المحاسبة مع خصم عام (نسبة أو مبلغ)، المسودات على الجهاز في صفحة الفواتير، وإزالة البحث عن عميل.",
+  "notes": "«كود الدخول» في شاشة الدخول، فتح الفواتير أسرع، تمرير أنعم في إنشاء الفاتورة، اقتراحات عميل بالأقرب، ووحدة «قطعة» في المرتجع.",
   "artifacts": []
 }

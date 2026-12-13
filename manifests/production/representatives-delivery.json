@@ -4,12 +4,12 @@
   "app": "representatives-delivery",
   "channel": "production",
   "packageName": "com.familyhealth.representatives.delivery",
-  "versionCode": 12,
-  "versionName": "1.0.11",
-  "apkUrl": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/representatives-delivery-v1.0.11/representatives-delivery-1.0.11.apk",
-  "sha256": "921c56a152d0bfe5bb6f7c8dbd1679e7652576cea976b23322b976d4edf5b8cc",
-  "sizeBytes": 66570864,
+  "versionCode": 13,
+  "versionName": "1.0.12",
+  "apkUrl": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/representatives-delivery-v1.0.12/representatives-delivery-1.0.12.apk",
+  "sha256": "39db9b7b319f0837cccc474022bf2c6ab4b1ba34fe15b4b36aea95d1ed3b72d8",
+  "sizeBytes": 66570868,
   "required": true,
-  "notes": "صفحة الفواتير مع تصنيف المناديب بدلًا من «اليوم»، وتقرير جلسة بتنسيق جديد.",
+  "notes": "فاتورة «لم يتم التسليم» في جلسة منتهية تُختار من جديد، «كود الدخول»، فتح الفواتير أسرع، ووحدة «قطعة» في المرتجع.",
   "artifacts": []
 }

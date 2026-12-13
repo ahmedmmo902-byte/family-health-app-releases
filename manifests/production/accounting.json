@@ -4,21 +4,21 @@
   "app": "accounting",
   "channel": "production",
   "packageName": "com.example.accounting",
-  "versionCode": 79,
-  "versionName": "1.0.78",
-  "apkUrl": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/accounting-v1.0.78/accounting-1.0.78.apk",
-  "sha256": "2911216a1fa97447937314b9c1ce422f1813a2f1c5e8b01df57077f273a41a63",
-  "sizeBytes": 85755402,
+  "versionCode": 80,
+  "versionName": "1.0.79",
+  "apkUrl": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/accounting-v1.0.79/accounting-1.0.79.apk",
+  "sha256": "3e58147dad4498469a67be6871c806338cea2d713f6232bb9c7b5994381de381",
+  "sizeBytes": 85640714,
   "required": true,
-  "notes": "خصم المندوب العام يظهر في مراجعة الفواتير، عرض «كرتونة (6)»، ترتيب الأصناف، وإصلاح صفحة اختيار الأصناف الفارغة، وجلسات التوصيل في «الجلسات».",
+  "notes": "صفحة فاتورة الويب مثل صفحة الفاتورة العادية بشريط إجراءات واحد، تحذير كمية مختصر، واقتراحات أدق تفهم «أ/ا» و«ة/ه».",
   "artifacts": [
     {
       "abi": "arm64-v8a",
       "packageName": "com.example.accounting",
-      "versionCode": 79,
-      "versionName": "1.0.78",
-      "url": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/accounting-v1.0.78/accounting-1.0.78-arm64-v8a.apk",
-      "sha256": "717bac7e7705fe9518834a327592cbda85d378951366bc310d6530fd7b489dbd",
+      "versionCode": 80,
+      "versionName": "1.0.79",
+      "url": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/accounting-v1.0.79/accounting-1.0.79-arm64-v8a.apk",
+      "sha256": "f8e5430e7cd5cd67dd0bf3fd2670d4f1e779ff9aabd41311f116c57a214d3b9e",
       "sizeBytes": 31254005
     }
   ]
