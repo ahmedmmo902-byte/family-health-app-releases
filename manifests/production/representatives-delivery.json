@@ -4,22 +4,22 @@
   "app": "representatives-delivery",
   "channel": "production",
   "packageName": "com.familyhealth.representatives.delivery",
-  "versionCode": 14,
-  "versionName": "1.0.13",
-  "apkUrl": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/representatives-delivery-v1.0.13/representatives-delivery-1.0.13.apk",
-  "sha256": "839e5e4705ca5090f9a8eddbc84ce970908489ab4ce6cd23bc69099cf7e713be",
-  "sizeBytes": 66652788,
+  "versionCode": 15,
+  "versionName": "1.0.14",
+  "apkUrl": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/representatives-delivery-v1.0.14/representatives-delivery-1.0.14.apk",
+  "sha256": "9b8960d8496190ef045545227d9ce28aa8ab3e97175da2c5aaeda677634a6661",
+  "sizeBytes": 66538064,
   "required": true,
-  "notes": "زر «تعديل المراجعة» للفاتورة المرفوضة وإرسالها من جديد، «تعديل المقترح» للمرتجع المرفوض، المرتجعات في جدول أصناف واضح، وتحديثات قادمة بحجم أصغر.",
+  "notes": "إضافة أصناف المرتجع بشكل جديد، سعر الصنف وإجمالي المرتجع ظاهران، وتفاصيل المرتجع بشكل فاتورة المرتجع.",
   "artifacts": [
     {
       "abi": "arm64-v8a",
       "packageName": "com.familyhealth.representatives.delivery",
-      "versionCode": 14,
-      "versionName": "1.0.13",
-      "url": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/representatives-delivery-v1.0.13/representatives-delivery-1.0.13-arm64-v8a.apk",
-      "sha256": "0ff06514240697c8ab5559e4372b8734341cba9321e7cbaf518577632688e09e",
-      "sizeBytes": 22982465
+      "versionCode": 15,
+      "versionName": "1.0.14",
+      "url": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/representatives-delivery-v1.0.14/representatives-delivery-1.0.14-arm64-v8a.apk",
+      "sha256": "9f28294d9ac5be51d331f65c1bbbe14d3aa71f1ab361aeb24990700afb344a20",
+      "sizeBytes": 22916893
     }
   ]
 }
