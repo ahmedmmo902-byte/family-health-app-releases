@@ -4,12 +4,22 @@
   "app": "representatives",
   "channel": "production",
   "packageName": "com.familyhealth.representatives",
-  "versionCode": 13,
-  "versionName": "1.0.12",
-  "apkUrl": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/representatives-v1.0.12/representatives-1.0.12.apk",
-  "sha256": "81e45c545e04c6e07f009f7c3697f25a7afbf70a4cc30b66ab3dfe01eaf67a19",
-  "sizeBytes": 66570860,
+  "versionCode": 14,
+  "versionName": "1.0.13",
+  "apkUrl": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/representatives-v1.0.13/representatives-1.0.13.apk",
+  "sha256": "c7abdd13f9018996558db0dc3ec3763e39ee0e7365bd6d44c5c8f207b359e789",
+  "sizeBytes": 66652784,
   "required": true,
-  "notes": "«كود الدخول» في شاشة الدخول، فتح الفواتير أسرع، تمرير أنعم في إنشاء الفاتورة، اقتراحات عميل بالأقرب، ووحدة «قطعة» في المرتجع.",
-  "artifacts": []
+  "notes": "التحديثات القادمة تنزل بحجم أصغر بكثير: ملف يناسب جهازك فقط.",
+  "artifacts": [
+    {
+      "abi": "arm64-v8a",
+      "packageName": "com.familyhealth.representatives",
+      "versionCode": 14,
+      "versionName": "1.0.13",
+      "url": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/representatives-v1.0.13/representatives-1.0.13-arm64-v8a.apk",
+      "sha256": "fe22e259eb8932ebfdc5a1229f787526aaebc714ccf00fc0c17c999527a0f97b",
+      "sizeBytes": 22982461
+    }
+  ]
 }

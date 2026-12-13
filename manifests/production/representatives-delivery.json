@@ -4,12 +4,22 @@
   "app": "representatives-delivery",
   "channel": "production",
   "packageName": "com.familyhealth.representatives.delivery",
-  "versionCode": 13,
-  "versionName": "1.0.12",
-  "apkUrl": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/representatives-delivery-v1.0.12/representatives-delivery-1.0.12.apk",
-  "sha256": "39db9b7b319f0837cccc474022bf2c6ab4b1ba34fe15b4b36aea95d1ed3b72d8",
-  "sizeBytes": 66570868,
+  "versionCode": 14,
+  "versionName": "1.0.13",
+  "apkUrl": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/representatives-delivery-v1.0.13/representatives-delivery-1.0.13.apk",
+  "sha256": "839e5e4705ca5090f9a8eddbc84ce970908489ab4ce6cd23bc69099cf7e713be",
+  "sizeBytes": 66652788,
   "required": true,
-  "notes": "فاتورة «لم يتم التسليم» في جلسة منتهية تُختار من جديد، «كود الدخول»، فتح الفواتير أسرع، ووحدة «قطعة» في المرتجع.",
-  "artifacts": []
+  "notes": "زر «تعديل المراجعة» للفاتورة المرفوضة وإرسالها من جديد، «تعديل المقترح» للمرتجع المرفوض، المرتجعات في جدول أصناف واضح، وتحديثات قادمة بحجم أصغر.",
+  "artifacts": [
+    {
+      "abi": "arm64-v8a",
+      "packageName": "com.familyhealth.representatives.delivery",
+      "versionCode": 14,
+      "versionName": "1.0.13",
+      "url": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/representatives-delivery-v1.0.13/representatives-delivery-1.0.13-arm64-v8a.apk",
+      "sha256": "0ff06514240697c8ab5559e4372b8734341cba9321e7cbaf518577632688e09e",
+      "sizeBytes": 22982465
+    }
+  ]
 }
