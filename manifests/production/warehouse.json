@@ -4,12 +4,12 @@
   "app": "warehouse",
   "channel": "production",
   "packageName": "com.example.flutter_application_4",
-  "versionCode": 38,
-  "versionName": "1.0.37",
-  "apkUrl": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/warehouse-v1.0.37/warehouse-1.0.37.apk",
-  "sha256": "9018875b1a42f53f44de190b1b23d679c9f1f209844bf6b03c59a147e42869fd",
-  "sizeBytes": 92607226,
+  "versionCode": 39,
+  "versionName": "1.0.38",
+  "apkUrl": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/warehouse-v1.0.38/warehouse-1.0.38.apk",
+  "sha256": "35500ced3dd19ee0f006fca95d485d76255fd7d66620d8d15db5fadbd12e2651",
+  "sizeBytes": 92607230,
   "required": true,
-  "notes": "توضيح أن الصنف المطابق مؤرشف وعرض سجله دون فقد بيانات الإضافة.",
+  "notes": "حذف الفاتورة وعكس الكميات معًا، ومنع تكرار عكس المخزون عند إعادة الطلب، وتحسين مزامنة الحركات مع المحاسبة.",
   "artifacts": []
 }
