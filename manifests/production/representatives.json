@@ -4,21 +4,21 @@
   "app": "representatives",
   "channel": "production",
   "packageName": "com.familyhealth.representatives",
-  "versionCode": 15,
-  "versionName": "1.0.14",
-  "apkUrl": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/representatives-v1.0.14/representatives-1.0.14.apk",
-  "sha256": "f0efeb50f0e184fb78bd9ce17fde564159cab2e22d7034724e478a0eec5aaa5c",
-  "sizeBytes": 66538060,
+  "versionCode": 16,
+  "versionName": "1.0.15",
+  "apkUrl": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/representatives-v1.0.15/representatives-1.0.15.apk",
+  "sha256": "ff0324cd0d922a6c8c607e87330697d83609c57f043feacdffe62993a9849c3a",
+  "sizeBytes": 66554444,
   "required": true,
-  "notes": "تفاصيل المرتجع بنفس شكل فاتورة المرتجع في المحاسبة.",
+  "notes": "تحسين ترتيب الأصناف بالسحب، وفلترة الفواتير وتنبيهات المديونية في لوحة المبيعات.",
   "artifacts": [
     {
       "abi": "arm64-v8a",
       "packageName": "com.familyhealth.representatives",
-      "versionCode": 15,
-      "versionName": "1.0.14",
-      "url": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/representatives-v1.0.14/representatives-1.0.14-arm64-v8a.apk",
-      "sha256": "e9c555c95948cb7327ca082257253457c21e3c249f0e4a68c847a83a951da50a",
+      "versionCode": 16,
+      "versionName": "1.0.15",
+      "url": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/representatives-v1.0.15/representatives-1.0.15-arm64-v8a.apk",
+      "sha256": "cb4f70e993718bd5dcf2eaa33e64729f85d76463a5492d8c701120158bd32aea",
       "sizeBytes": 22916889
     }
   ]
