@@ -4,21 +4,21 @@
   "app": "accounting",
   "channel": "production",
   "packageName": "com.example.accounting",
-  "versionCode": 83,
-  "versionName": "1.0.82",
-  "apkUrl": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/accounting-v1.0.82/accounting-1.0.82.apk",
-  "sha256": "e6cef3fbfc01123e37b041d975fa495d4275a0e647e37f7589361d191bf5a877",
+  "versionCode": 84,
+  "versionName": "1.0.83",
+  "apkUrl": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/accounting-v1.0.83/accounting-1.0.83.apk",
+  "sha256": "62e2aa799c21b3d0d3ff9c7fc34fb74744c8fb6426fcf298fae56aa7fe3c4d8d",
   "sizeBytes": 85935678,
   "required": true,
-  "notes": "إضافة مرتجع لفاتورة بيع منتهية من شاشة تعديلها، أو ربط مرتجع جديد بها، مع خصم المرتجع من قيمة الفاتورة والزيادة من المديونية وضبط التحصيل.",
+  "notes": "تحديث فوري لشاشة الفاتورة ومرتجعاتها وتحصيلها بعد أي عملية، وحفظ الخصم العام عند تعديل فاتورة في التوصيل، وإصلاح تعديل الفواتير ذات البنود الحرة.",
   "artifacts": [
     {
       "abi": "arm64-v8a",
       "packageName": "com.example.accounting",
-      "versionCode": 83,
-      "versionName": "1.0.82",
-      "url": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/accounting-v1.0.82/accounting-1.0.82-arm64-v8a.apk",
-      "sha256": "20bd0e1e544fd346911793623eff980e29a8d3c4515313e1ead51ed8d77c1d77",
+      "versionCode": 84,
+      "versionName": "1.0.83",
+      "url": "https://github.com/ahmedmmo902-byte/family-health-app-releases/releases/download/accounting-v1.0.83/accounting-1.0.83-arm64-v8a.apk",
+      "sha256": "2e144ae61d69d7cd40d64753d18b2296225c8fdbba665a434e9986cbe545eb1e",
       "sizeBytes": 31319593
     }
   ]
